@@ -92,7 +92,7 @@ That useless ocean biome is always in the way, let's face it. You can now soar t
 
 ### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/beheading.png) Potion of Beheading
 
-This one will make you lose your mind. And head, to be completely honest. Any entity (that can drop a skull) has a high chance of dropping its head when it is under this effect. The potion is somewhat unstable and the head will be consumed after a few seconds if left on the ground. Better pick it up quickly if you wanna keep it! Throw your extra rotten flesh in a charged potion to get one. Or three. Or two. Depends.
+This one will make you lose your mind. And head, to be completely honest. Any entity (that can drop a skull) has a high chance of dropping its head when killed under this effect. The potion is somewhat unstable and the head will be consumed after a few seconds if left on the ground. Better pick it up quickly if you wanna keep it! Throw your extra rotten flesh in a charged potion to get one. Or three. Or two. Depends.
 
 ### Potion of Dispel
 
