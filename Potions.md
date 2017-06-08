@@ -4,7 +4,7 @@ All potions in extra alchemy try to stay as close as possible to the vanilla loo
 All recipes are also customizeable via a second config file that generates on the first run of the mod in your _config_ folder.
 Most of the potions (namely, the non-instant ones) also follow the vanilla rule of "redstone=time extension, glowstone=power increase", with a few exceptions. Let's dive right into their effect:
 
-### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/fuse.png) Potion of Fuse 
+### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/fuse2.png) Potion of Fuse 
 
 When this effect runs out, the entity explodes. Kaboom. Best use is arrow form, to get that extra bit of damage when they least expect it (2 seconds after being hit by the arrow, that is. Maybe not that unexpected actually).
 This is actually one of the exception to the redstone rule, since it gets shortened by it, instead of extended.
