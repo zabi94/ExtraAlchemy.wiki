@@ -1,4 +1,4 @@
-# Potions [Wiki WIP]
+# Potions
 
 All potions in extra alchemy try to stay as close as possible to the vanilla look and feel, for this reason all the recipes are completely pre-configured in a way so that no new items are required, and it's all done in the vanilla brewing stand. It's all organic, non-ogm, palm oil-free vanilla items! They also all come with splash, lingering and arrow variants out-of-the-box.
 All recipes are also customizeable via a second config file that generates on the first run of the mod in your _config_ folder.
@@ -72,4 +72,28 @@ Burn, baby, burn! This potion will do just that, it sets things on fire: you, yo
 
 ### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/detection.png) Potion of Detection
 
-It's like a workout for your senses, this potion will make you perceive all entities around you in a giant radius for a short time... All you need is the secret hidden is spider eyes and mundane potions
+It's like a workout for your senses, this potion will make you perceive all entities around you in a giant radius for a short time... All you need is the secret hidden in spider eyes and mundane potions
+
+### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/learning.png) Potion of Learning
+
+A block of lapis dissolved into a thick potion will make your intelligence bursting, and any experience gained will be increased by 10%. You can also absorb xp orbs instantly and in a bigger radius, ending that annoying orbitating habit they have. Neat, isn't it?
+
+### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/leech.png) Potion of Leech
+
+Ever heard of life steal? A glistening melon slice soaked in an instant damage potion will do the trick I think. That's it, really simple ;)
+
+### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/gravity.png) Potion of Gravity
+
+Whenever a friend needs a reality check and you wanna get his or her feet back to the ground, the potion of Gravity will help you achieve that. Expecially when that friend is a bat, a ghast or a blaze. A nether brick (item, not block) in a thick potion is all you need. 
+
+### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/sails.png) Potion of the 7 Seas
+
+That useless ocean biome is always in the way, let's face it. You can now soar through it with just a boat, a brewing stand, some fire, a raw fish, and some long lasting swiftness potion. This potion will upgrade whatever boat you hop on with lightning speed rockets that will make any ocean look like a puddle
+
+### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/beheading.png) Potion of Beheading
+
+This one will make you lose your mind. And head, to be completely honest. Any entity (that can drop a skull) has a high chance of dropping its head when it is under this effect. The potion is somewhat unstable and the head will be consumed after a few seconds if left on the ground. Better pick it up quickly if you wanna keep it! Throw your extra rotten flesh in a charged potion to get one. Or three. Or two. Depends.
+
+### Potion of Dispel
+
+How annoying is that "Thorns II, Protection IV, Unbreaking V diamond chestplate of omnipotence" your friend just got from an admin? With a couple strong learning potions and some poisonous potatoes that might become a "Thorns I, Protection II diamond chestplate of rubbish". Every application of this potion has a small chance *per item* to remove one level *per enchantment* from it. It takes a couple tries though. Good luck my friend!
