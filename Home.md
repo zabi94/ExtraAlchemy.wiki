@@ -11,12 +11,11 @@ Extra Alchemy is a Minecraft Mod that expands on the brewing possibilities of th
 It offers these features:
 
 - [New potions](https://github.com/zabi94/ExtraAlchemyIssues/wiki/Potions)
-- [Potion Combining and Potion Splitting]
-- [Vials]
-- [Brewing stand fuel alternative]
-- [Enchanted-like glint removal from potions]
-- [A Potion Bag]
-- [Mod Integration]
+- [Potion Combining and Potion Splitting](https://github.com/zabi94/ExtraAlchemyIssues/wiki/Potion-Modification)
+- [Vials](https://github.com/zabi94/ExtraAlchemyIssues/wiki/Vials)
+- [Brewing stand fuel alternative](https://github.com/zabi94/ExtraAlchemyIssues/wiki/Brewing-stand-tweaks)
+- [Enchanted-like glint removal from potions](https://github.com/zabi94/ExtraAlchemyIssues/wiki/Glint-Removal)
+- [A Potion Bag](https://github.com/zabi94/ExtraAlchemyIssues/wiki/Potion-Bags)
 - Stupid Jokes! (Optional)
 
 ## Where do I get it?
