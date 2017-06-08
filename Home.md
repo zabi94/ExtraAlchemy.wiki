@@ -16,6 +16,7 @@ It offers these features:
 - [Brewing stand fuel alternative](https://github.com/zabi94/ExtraAlchemyIssues/wiki/Brewing-stand-tweaks)
 - [Enchanted-like glint removal from potions](https://github.com/zabi94/ExtraAlchemyIssues/wiki/Glint-Removal)
 - [A Potion Bag](https://github.com/zabi94/ExtraAlchemyIssues/wiki/Potion-Bags)
+- [Recipes Customization](https://github.com/zabi94/ExtraAlchemyIssues/wiki/Recipes-Customization)
 - Stupid Jokes! (Optional)
 
 ## Where do I get it?
