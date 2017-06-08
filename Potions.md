@@ -78,7 +78,7 @@ It's like a workout for your senses, this potion will make you perceive all enti
 
 A block of lapis dissolved into a thick potion will make your intelligence bursting, and any experience gained will be increased by 10%. You can also absorb xp orbs instantly and in a bigger radius, ending that annoying orbitating habit they have. Neat, isn't it?
 
-### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/leech.png) Potion of Leech
+### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/leeching.png) Potion of Leech
 
 Ever heard of life steal? A glistening melon slice soaked in an instant damage potion will do the trick I think. That's it, really simple ;)
 
@@ -86,7 +86,7 @@ Ever heard of life steal? A glistening melon slice soaked in an instant damage p
 
 Whenever a friend needs a reality check and you wanna get his or her feet back to the ground, the potion of Gravity will help you achieve that. Expecially when that friend is a bat, a ghast or a blaze. A nether brick (item, not block) in a thick potion is all you need. 
 
-### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/sails.png) Potion of the 7 Seas
+### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/sailing.png) Potion of the 7 Seas
 
 That useless ocean biome is always in the way, let's face it. You can now soar through it with just a boat, a brewing stand, some fire, a raw fish, and some long lasting swiftness potion. This potion will upgrade whatever boat you hop on with lightning speed rockets that will make any ocean look like a puddle
 
