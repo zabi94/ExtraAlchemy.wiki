@@ -77,7 +77,7 @@ It's like a workout for your senses, this potion will make you perceive all enti
 
 ### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/learning.png) Potion of Learning
 
-A block of lapis dissolved into a thick potion will make your intelligence bursting, and any experience gained will be increased by 10%. You can also absorb xp orbs instantly and in a bigger radius, ending that annoying orbitating habit they have. Neat, isn't it?
+A block of lapis dissolved into a thick potion will make your intelligence reach new heights, and any experience gained will be increased by 10%. You can also absorb xp orbs instantly and in a bigger radius, ending that annoying orbitating habit they have. Neat, isn't it?
 
 ### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/leeching.png) Potion of Leech
 
