@@ -98,3 +98,9 @@ This one will make you lose your mind. And head, to be completely honest. Any en
 ### Potion of Dispel
 
 How annoying is that "Thorns II, Protection IV, Unbreaking V diamond chestplate of omnipotence" your friend just got from an admin? With a couple strong learning potions and some poisonous potatoes that might become a "Thorns I, Protection II diamond chestplate of rubbish". Every application of this potion has a small chance *per item* to remove one level *per enchantment* from it. It takes a couple tries though. Good luck my friend!
+
+### Charged Potion(s)
+
+Pretty much like their vanilla counterparts (mundane, awkward and thick), these 2 potions serve no purpose apart from being part of the recipes of the most powerful ones in this mod. There are 2 tiers, and you'll need to use the second one to craft other potions, by default.  
+To get tier 1 throw a gold ingot into a thick potion.  
+To get tier 2 throw a prismarine crystal into the first tier.
