@@ -33,3 +33,43 @@ Hey, you wouldn't hurt somebody that is clearly not willing to hit you, right? W
 ### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/piper.png) Potion of the Piper
 
 You don't know what being a true animal lover means until you drink some wheat in an awkward potion bottle. Only then you will understand. And animals will love you too. Quite literally, since they won't stop following you for a couple minutes. Maybe it's the pherormones, who knows?
+
+### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/crumbling.png) Potion of Crumbling
+
+The earth crumbles under the feet of those who are affected by this potion: dirt, sand, gravel and stone just melt away. Either you want to use it for a chicken powered automatic quarry or to add an obstacle into your enemy's path, this potion will do just that, all you need is a piece of flint dissolved into a thick potion. And maybe chickens.
+
+### Potion of Concentration
+
+Don't you hate those distracting potion particles that spawn right in front of your face whenever you have a nice effect on you? Because I definitely do, and this potion just takes them away. At least until you reapply the effect. Pop an egg into an awkward potion to profit from this effect.
+
+### Potion of Freezing
+
+Sometimes you just gotta run away from danger, but sometimes danger follows you. With this concoction you can block whatever entity you want and encase it in magical ice, that melts over time without generating any water and won't cause suffocation. Use a snowball and an awkward potion to keep danger at bay.
+
+### Potion of Return
+
+This one's for you, fellow travellers: some prismarine and an awkward potion will take you right back to your bed, wherever you might be. Almost wherever actually, you need to be in the same dimension and actually _have_ a bed which is also unobstructed. But hey, it's pretty handy, isn't it?
+
+### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/photosynthesis.png) Potion of Photosynthesis
+
+What's on the menù? SUNLIGHT. Lots of it. If you stand in the sun your hunger refills slowly. All you need are some beetroot seeds and an awkward potion. This might alleviate your hunger, but you definitely won't feel full. I bet that hunger will come back shortly if you don't actually eat something tangible.
+
+### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/hurry.png) Potion of Hurry
+
+Have you ever thought that things and appliances in your house can _sense_ when you are in a hurry, and slow down their process on purpose? Not with this potion, sir! Any block that has a non random progress (Tile Entities for those who know what I'm talking about) will do their work that much quicker. So furnaces will cook faster, Brewing Stands will be snappier, and other modded blocks also seem to get a little bit of speed magic. Stay away from ender quarries though... They don't like the smell Cookies and Charged Potions (2) give you...
+
+### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/cheatdeath.gif) Potion of Cheat Death and Death Clock
+
+You might think you can actually cheat death itself. You'd be right! This potion makes you completely immune to it... to a degree. While you are under this effect, should you die, you will be revived immediately and given some health back, but mr and mrs Death will be in pursuit of your soul, and this effect will turn into death clock, still retaining its invincibility effects, but at any given time while it is on, you risk to be *brutally removed from the world of the living*, and, differently from a normal death, your belongings will follow you. Of course it's not guaranteed that you will be found, and there is a chance that you will actually survive long enough for death to give the hunt up, but the closer you get to 0, the higher the chance of murder. That's very unfortunate, isn't it? I shouldn't probably tell you the recipe for disaster, but a golden apple and a charged potion tier 2 should do the trick. You've been warned!
+
+### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/reincarnation.png) Potion of Reincarnation
+
+You know that 32:00 magnetism potion that you spent so many iron ingots on? Wouldn't it be a shame if you died and lost it without any possibility of refund? This potion is the solution: your effects will follow your soul back to your spawn point. Died from wither? Too bad! Wither will follow you too! Unless you make it stronger, by following the recipe with a piece of glowstone powder. Not interested in the bad effect immunity? just use a piece of leather into an awkward potion then.
+
+### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/combustion.png) Potion of Combustion
+
+Burn, baby, burn! This potion will do just that, it sets things on fire: you, your surroundings, anything that can be cooked while it's in your hands... All you need is a mundane potion and coal in block form.
+
+### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/detection.png) Potion of Detection
+
+It's like a workout for your senses, this potion will make you perceive all entities around you in a giant radius for a short time... All you need is the secret hidden is spider eyes and mundane potions
