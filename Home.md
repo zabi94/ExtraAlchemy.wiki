@@ -1,4 +1,4 @@
-# Extra Alchemy Wiki
+# Extra Alchemy Wiki [WIP]
 
 ![logo](http://zabi.altervista.org/minecraft/extraalchemy/banner.png)
 
