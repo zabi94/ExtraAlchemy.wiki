@@ -1,0 +1,1 @@
+###### License: You can include the mod in your modpack as long as you don't make any profit from it. You cannot re-upload or re-host mod files to other services unless authorized by the mod author (Simone Zanin, aka zabi94). All rights reserved unless otherwise stated
