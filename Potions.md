@@ -1,7 +1,7 @@
 # Potions
 
-All potions in extra alchemy try to stay as close as possible to the vanilla look and feel, for this reason all the recipes are completely pre-configured in a way so that no new items are required, and it's all done in the vanilla brewing stand. It's all organic, non-ogm, palm oil-free vanilla items! They also all come with splash, lingering and arrow variants out-of-the-box.
-All recipes are also customizeable via a second config file that generates on the first run of the mod in your _config_ folder.
+All potions in extra alchemy try to stay as close as possible to the vanilla look and feel, for this reason all the recipes are completely pre-configured in a way so that no new items are required, and it's all done in the vanilla brewing stand. It's all organic, non-ogm, palm oil-free vanilla items! They also all come with splash, lingering and arrow variants out-of-the-box.  
+All recipes are also customizeable via a second config file that generates on the first run of the mod in your _config_ folder. Disabling a mod in the config only disables the recipe, existing potions will continue to work.  
 Most of the potions (namely, the non-instant ones) also follow the vanilla rule of "redstone=time extension, glowstone=power increase", with a few exceptions. Let's dive right into their effect:
 
 ### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/fuse2.png) Potion of Fuse 
