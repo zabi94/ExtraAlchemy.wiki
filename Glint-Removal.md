@@ -1,4 +1,4 @@
-# Glint
+# Glint (Moved to its own mod, [NoMoreGlowingPots](https://minecraft.curseforge.com/projects/nomoreglowingpots))
 
 ### What is glint?
 
