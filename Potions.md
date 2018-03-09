@@ -71,9 +71,9 @@ You know that 32:00 magnetism potion that you spent so many iron ingots on? Woul
 
 Burn, baby, burn! This potion will do just that, it sets things on fire: you, your surroundings, anything that can be cooked while it's in your hands... All you need is a mundane potion and coal in block form.
 
-### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/detection.png) Potion of Detection
+### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/detection.png) ~~Potion of Detection~~
 
-It's like a workout for your senses, this potion will make you perceive all entities around you in a giant radius for a short time... All you need is the secret hidden in spider eyes and mundane potions
+~~It's like a workout for your senses, this potion will make you perceive all entities around you in a giant radius for a short time... All you need is the secret hidden in spider eyes and mundane potions~~ Removed from the mod for technical changes
 
 ### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/learning.png) Potion of Learning
 
