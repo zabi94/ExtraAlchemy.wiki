@@ -22,5 +22,5 @@ It offers these features:
 ## Where do I get it?
 
 - You can download the mod from its [CurseForge project page](https://minecraft.curseforge.com/projects/extra-alchemy) or you can download the latest build directly from [here](https://minecraft.curseforge.com/projects/extra-alchemy/files/latest).  
-- The mod depends on [CompatLayer](https://minecraft.curseforge.com/projects/compatlayer)  
+- ~~The mod depends on [CompatLayer](https://minecraft.curseforge.com/projects/compatlayer) ~~ 
 - [JEI](http://minecraft.curseforge.com/projects/just-enough-items-jei), although not required, is highly recommended for finding recipes and handling tooltip wrapping. Honestly, just install it, it's better this way
