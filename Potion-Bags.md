@@ -1,5 +1,11 @@
 # Potion Bags
 
+---
+
+THIS PAGE CONTAINS OUTDATED INFO
+
+---
+
 This was a hugely user-requested feature.  
 It's a way to carry around multiple potions without the inventory clutter they cause, and a quick way to consume your favourite ones.
 
