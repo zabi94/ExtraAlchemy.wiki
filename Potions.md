@@ -1,3 +1,9 @@
+# Important note
+
+This page was written for version 1.12 of the mod. Some of its content may be missing or work differently in newer versions, and might not mention newly added content.  
+
+I'll rewrite this page to reflect changes eventually, for the time being use REI to find out new recipes.
+---
 # Potions
 
 All potions in extra alchemy try to stay as close as possible to the vanilla look and feel, for this reason all the recipes are completely pre-configured in a way so that no new items are required, and it's all done in the vanilla brewing stand. It's all organic, non-ogm, palm oil-free vanilla items! They also all come with splash, lingering and arrow variants out-of-the-box.  
@@ -27,6 +33,8 @@ Going for a swim? Watch out for this potion then, 'cause it will make you sink f
 
 Get this potion applied somewhere in your world. Walk for a minute. Boom, you're back to the starting point. That's basically how this works. It's just a magic tether linking you to a place and when the time runs out youo get teleported back to it. If you are in the same dimension, that is. For travelling across dimensions your link might need a little power boost, or you'll just get hurt when the time runs out. Throw an ender eye into a long slowness potion to get your one way ticket back. Just in case you want to go to the end without killing that poor creature that lives there, and still get back...
 
+> Level II is missing in newer versions, as I'm still waiting on a required library
+
 ### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/pacifism.png) Potion of Pacifism
 
 Hey, you wouldn't hurt somebody that is clearly not willing to hit you, right? Well, if you do this potion will freeze your legs off. Anything that hurts a pacifist creature will get slowed down by the power of karma. If you wanna join the nonviolent revolution get yourself a golden apple, some harming potion, shake vigorously and down the whole thing.
@@ -47,6 +55,8 @@ Don't you hate those distracting potion particles that spawn right in front of y
 
 Sometimes you just gotta run away from danger, but sometimes danger follows you. With this concoction you can block whatever entity you want and encase it in magical ice, that melts over time without generating any water and won't cause suffocation. Use a snowball and an awkward potion to keep danger at bay.
 
+> Still not available in newer versions
+
 ### Potion of Return
 
 This one's for you, fellow travellers: some prismarine and an awkward potion will take you right back to your bed, wherever you might be. Almost wherever actually, you need to be in the same dimension and actually _have_ a bed which is also unobstructed. But hey, it's pretty handy, isn't it?
@@ -59,9 +69,13 @@ What's on the menù? SUNLIGHT. Lots of it. If you stand in the sun your hunger r
 
 Have you ever thought that things and appliances in your house can _sense_ when you are in a hurry, and slow down their process on purpose? Not with this potion, sir! Any block that has a non random progress (Tile Entities for those who know what I'm talking about) will do their work that much quicker. So furnaces will cook faster, Brewing Stands will be snappier, and other modded blocks also seem to get a little bit of speed magic. Stay away from ender quarries though... They don't like the smell Cookies and Charged Potions (2) give you...
 
+> Not available in newer versions, won't return at all because I really disliked how it turned out
+
 ### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/cheatdeath.gif) Potion of Cheat Death and Death Clock
 
 You might think you can actually cheat death itself. You'd be right! This potion makes you completely immune to it... to a degree. While you are under this effect, should you die, you will be revived immediately and given some health back, but mr and mrs Death will be in pursuit of your soul, and this effect will turn into death clock, still retaining its invincibility effects, but at any given time while it is on, you risk to be *brutally removed from the world of the living*, and, differently from a normal death, your belongings will follow you. Of course it's not guaranteed that you will be found, and there is a chance that you will actually survive long enough for death to give the hunt up, but the closer you get to 0, the higher the chance of murder. That's very unfortunate, isn't it? I shouldn't probably tell you the recipe for disaster, but a golden apple and a charged potion tier 2 should do the trick. You've been warned!
+
+> Not available in newer versions, won't return at all because I really disliked how it turned out
 
 ### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/reincarnation.png) Potion of Reincarnation
 
@@ -71,9 +85,11 @@ You know that 32:00 magnetism potion that you spent so many iron ingots on? Woul
 
 Burn, baby, burn! This potion will do just that, it sets things on fire: you, your surroundings, anything that can be cooked while it's in your hands... All you need is a mundane potion and coal in block form.
 
-### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/detection.png) ~~Potion of Detection~~
+### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/detection.png) Potion of Detection
 
-~~It's like a workout for your senses, this potion will make you perceive all entities around you in a giant radius for a short time... All you need is the secret hidden in spider eyes and mundane potions~~ Removed from the mod for technical changes
+It's like a workout for your senses, this potion will make you perceive all entities around you in a giant radius for a short time... All you need is the secret hidden in spider eyes and mundane potions
+
+> Not available in 1.12, but exists in 1.16.5+
 
 ### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/learning.png) Potion of Learning
 
@@ -82,6 +98,8 @@ A block of lapis dissolved into a thick potion will make your intelligence reach
 ### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/leeching.png) Potion of Leech
 
 Ever heard of life steal? A glistening melon slice soaked in an instant damage potion will do the trick I think. That's it, really simple ;)
+
+> Still not available in newer versions
 
 ### ![icon](http://zabi.altervista.org/minecraft/extraalchemy/icons/gravity.png) Potion of Gravity
 
@@ -95,12 +113,18 @@ That useless ocean biome is always in the way, let's face it. You can now soar t
 
 This one will make you lose your mind. And head, to be completely honest. Any entity (that can drop a skull) has a high chance of dropping its head when killed under this effect. The potion is somewhat unstable and the head will be consumed after a few seconds if left on the ground. Better pick it up quickly if you wanna keep it! Throw your extra rotten flesh in a charged potion to get one. Or three. Or two. Depends.
 
+> Still not available in newer versions
+
 ### Potion of Dispel
 
 How annoying is that "Thorns II, Protection IV, Unbreaking V diamond chestplate of omnipotence" your friend just got from an admin? With a couple strong learning potions and some poisonous potatoes that might become a "Thorns I, Protection II diamond chestplate of rubbish". Every application of this potion has a small chance *per item* to remove one level *per enchantment* from it. It takes a couple tries though. Good luck my friend!
+
+> Still not available in newer versions
 
 ### Charged Potion(s)
 
 Pretty much like their vanilla counterparts (mundane, awkward and thick), these 2 potions serve no purpose apart from being part of the recipes of the most powerful ones in this mod. There are 2 tiers, and you'll need to use the second one to craft other potions, by default.  
 To get tier 1 throw a gold ingot into a thick potion.  
 To get tier 2 throw a prismarine crystal into the first tier.
+
+> Not available in newer versions, won't probably return
