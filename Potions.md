@@ -3,7 +3,9 @@
 This page was written for version 1.12 of the mod. Some of its content may be missing or work differently in newer versions, and might not mention newly added content.  
 
 I'll rewrite this page to reflect changes eventually, for the time being use REI to find out new recipes.
+
 ---
+
 # Potions
 
 All potions in extra alchemy try to stay as close as possible to the vanilla look and feel, for this reason all the recipes are completely pre-configured in a way so that no new items are required, and it's all done in the vanilla brewing stand. It's all organic, non-ogm, palm oil-free vanilla items! They also all come with splash, lingering and arrow variants out-of-the-box.  
