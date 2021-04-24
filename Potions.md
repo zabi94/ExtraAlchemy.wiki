@@ -1,8 +1,11 @@
-# Important note
+# Important notes
 
-This page was written for version 1.12 of the mod. Some of its content may be missing or work differently in newer versions, and might not mention newly added content.  
+_**This page was written for version 1.12 of the mod.**_  
+Most recipes have changed, for the time being use REI to find out the new ones.  
+Newly added potions are still not listed.  
+Some potions either are still in the process of being ported to newer versions, or have been removed completely, even from future versions. You'll find notes in the relevant paragraphs. Everything else should work pretty much the same way.  
 
-I'll rewrite this page to reflect changes eventually, for the time being use REI to find out new recipes.
+I'll rewrite this page to reflect changes eventually.
 
 ---
 
